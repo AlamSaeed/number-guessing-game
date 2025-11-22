@@ -1,0 +1,17 @@
+
+    <script>
+       let a = Math.floor(Math.random()*100);
+       let b = prompt("enter number between 1-100 to Guess");
+       let c = 1;
+       while(a !=b){
+           if(a>b){
+                b = prompt("To Low: guess again");
+                c++;
+           }
+           else{
+               b = prompt("To High: guess again");
+               c++; 
+           }
+        }
+        document.write(`<h2> Congratulation You Guess The Right Number In &nbsp;${c}&nbsp; Times <br><br> Number Is &nbsp;${b} </h2>`);
+    </script>
